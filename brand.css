@@ -21,3 +21,6 @@
 .hero-sub{color:rgba(255,255,255,.94)!important}
 .hero .kick{color:rgba(255,255,255,.85)!important}
 .head .mark-ar,.head .mark-en,.head .nav a{color:#fff!important}
+
+img{color:transparent;font-size:0}
+.mi-th,.pdp-media{background-color:rgba(0,0,0,.06)}
